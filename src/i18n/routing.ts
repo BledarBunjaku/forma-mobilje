@@ -8,7 +8,7 @@ export const routing = defineRouting({
     name: "NEXT_LOCALE",
     maxAge: 60 * 60 * 24 * 365
   },
-  localeDetection: true
+  localeDetection: false
 });
 
 export type Locale = (typeof routing.locales)[number];
