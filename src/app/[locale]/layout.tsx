@@ -51,10 +51,12 @@ export async function generateMetadata({
       canonical: path,
       languages: {
         sq: "/sq",
-        en: "/en"
+        en: "/en",
+        "x-default": "/sq"
       }
     },
     openGraph: {
+      siteName: "Forma Mobilje",
       title: t("ogTitle"),
       description: t("ogDescription"),
       type: "website",
@@ -115,8 +117,14 @@ export default async function LocaleLayout({
     },
     areaServed: "Kosovo",
     telephone: "+38345687650",
+    priceRange: "€€",
+    hasMap:
+      "https://www.google.com/maps/search/?api=1&query=Rruga%20Abedin%20Sogojeva%2C%20Pristina%2C%20Kosovo%2010000",
     openingHours: "Mo-Sa 09:00-18:00",
-    sameAs: ["https://www.facebook.com/", "https://www.instagram.com/"],
+    sameAs: [
+      "https://www.facebook.com/formamobilje",
+      "https://www.instagram.com/mobiljeforma"
+    ],
     makesOffer:
       locale === "sq"
         ? [

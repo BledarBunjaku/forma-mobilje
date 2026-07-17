@@ -589,7 +589,7 @@ function Footer() {
         </div>
         <div className="grid gap-8 sm:grid-cols-3">
           <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("contact")}</p><a href="tel:+38345687650" className="flex items-center gap-2"><Phone className="size-4" /> +383 45 687 650</a><p className="mt-3 flex items-center gap-2"><MapPin className="size-4" /> {t("location")}</p></div>
-          <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("social")}</p><p className="flex items-center gap-2"><Instagram className="size-4" /> Instagram</p><p className="mt-3 flex items-center gap-2"><Facebook className="size-4" /> Facebook</p></div>
+          <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("social")}</p><a href="https://www.instagram.com/mobiljeforma" target="_blank" rel="noreferrer" className="flex items-center gap-2"><Instagram className="size-4" /> Instagram</a><a href="https://www.facebook.com/formamobilje" target="_blank" rel="noreferrer" className="mt-3 flex items-center gap-2"><Facebook className="size-4" /> Facebook</a></div>
           <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("hours")}</p><p className="flex items-center gap-2"><Clock className="size-4" /> {t("days")}</p><p className="mt-3">09:00-18:00</p></div>
         </div>
       </div>
