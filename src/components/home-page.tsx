@@ -588,7 +588,7 @@ function Footer() {
           <p className="mt-4 max-w-sm leading-7 text-background/58">{t("text")}</p>
         </div>
         <div className="grid gap-8 sm:grid-cols-3">
-          <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("contact")}</p><p className="flex items-center gap-2"><Phone className="size-4" /> +383 44 000 000</p><p className="mt-3 flex items-center gap-2"><MapPin className="size-4" /> {t("location")}</p></div>
+          <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("contact")}</p><a href="tel:+38345687650" className="flex items-center gap-2"><Phone className="size-4" /> +383 45 687 650</a><p className="mt-3 flex items-center gap-2"><MapPin className="size-4" /> {t("location")}</p></div>
           <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("social")}</p><p className="flex items-center gap-2"><Instagram className="size-4" /> Instagram</p><p className="mt-3 flex items-center gap-2"><Facebook className="size-4" /> Facebook</p></div>
           <div><p className="mb-3 text-xs uppercase tracking-[0.2em] text-background/45">{t("hours")}</p><p className="flex items-center gap-2"><Clock className="size-4" /> {t("days")}</p><p className="mt-3">09:00-18:00</p></div>
         </div>
@@ -596,7 +596,7 @@ function Footer() {
       <div className="mx-auto mt-12 max-w-7xl overflow-hidden border border-background/10">
         <iframe
           title={t("mapTitle")}
-          src="https://www.google.com/maps?q=Prishtina%20Kosovo&output=embed"
+          src="https://www.google.com/maps?q=Rruga%20Abedin%20Sogojeva%2C%20Pristina%2C%20Kosovo%2010000&output=embed"
           className="h-72 w-full grayscale"
           loading="lazy"
         />
@@ -610,7 +610,7 @@ function FloatingWhatsApp() {
 
   return (
     <Link
-      href="https://wa.me/38344000000"
+      href="https://wa.me/38345687650"
       aria-label={t("whatsapp")}
       className="fixed bottom-5 right-5 z-40 inline-flex size-14 items-center justify-center rounded-full bg-foreground text-background shadow-2xl transition hover:scale-105"
     >

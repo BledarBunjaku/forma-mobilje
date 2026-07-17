@@ -36,7 +36,7 @@ export async function generateMetadata({
   const path = locale === "sq" ? "/sq" : "/en";
 
   return {
-    metadataBase: new URL("https://forma.example"),
+    metadataBase: new URL("https://www.formamobilje.com"),
     title: {
       default: t("title"),
       template: `%s | ${t("brand")}`
@@ -101,15 +101,20 @@ export default async function LocaleLayout({
   const businessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "Forma",
-    image: "https://forma.example/projects/forma-project-13.webp",
+    name: "Forma Mobilje",
+    legalName: "Forma Mobilje",
+    url: "https://www.formamobilje.com",
+    image: "https://www.formamobilje.com/projects/forma-project-13.webp",
     address: {
       "@type": "PostalAddress",
-      addressCountry: "XK",
-      addressLocality: "Prishtina"
+      streetAddress: "Pristina - Rruga Abedin Sogojeva",
+      addressLocality: "Pristina",
+      addressRegion: "Kosovo",
+      postalCode: "10000",
+      addressCountry: "AL"
     },
     areaServed: "Kosovo",
-    telephone: "+383 44 000 000",
+    telephone: "+38345687650",
     openingHours: "Mo-Sa 09:00-18:00",
     sameAs: ["https://www.facebook.com/", "https://www.instagram.com/"],
     makesOffer:
