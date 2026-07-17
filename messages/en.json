@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "brand": "Forma",
+    "title": "Custom Furniture Kosovo | Premium Kitchens, Wardrobes and Interiors",
+    "description": "Premium made-to-measure kitchens, wardrobes, closets, TV units and custom furniture in Kosovo for local homeowners, diaspora clients and international partners.",
+    "keywords": [
+      "custom kitchens Kosovo",
+      "wardrobes Kosovo",
+      "custom furniture Kosovo",
+      "MDF High Gloss",
+      "MDF Supermat",
+      "melamine iveral",
+      "Prishtina furniture"
+    ],
+    "ogTitle": "Custom Furniture Designed Around Your Home",
+    "ogDescription": "Premium kitchens, wardrobes and furniture made with precision in Kosovo.",
+    "imageAlt": "Premium custom kitchen interior"
+  },
+  "nav": {
+    "home": "Home",
+    "kitchens": "Kitchens",
+    "wardrobes": "Wardrobes",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "quote": "Free Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle dark mode",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Made to measure in Kosovo",
+    "title": "Custom Furniture Designed Around Your Home",
+    "subtitle": "Premium kitchens, wardrobes and furniture made with precision.",
+    "primary": "Request Free Quote",
+    "secondary": "View Projects",
+    "scroll": "Scroll to services",
+    "imageAlt": "Modern premium kitchen with custom cabinetry"
+  },
+  "services": {
+    "eyebrow": "Disciplines",
+    "title": "Quiet luxury for every room.",
+    "text": "From first measurement to final installation, every detail is shaped around the architecture and daily rhythm of your home.",
+    "cta": "Start project",
+    "items": [
+      {
+        "title": "Kitchens",
+        "text": "Architectural kitchens planned around cooking, storage, lighting and everyday family routines."
+      },
+      {
+        "title": "Wardrobes",
+        "text": "Made-to-measure wardrobes with elegant fronts, silent fittings and carefully organized interiors."
+      },
+      {
+        "title": "TV Units",
+        "text": "Floating media walls and refined living room storage with clean proportions and concealed cabling."
+      },
+      {
+        "title": "Bedrooms",
+        "text": "Calm bedroom systems with headboards, closets, vanities and integrated lighting."
+      },
+      {
+        "title": "Custom Furniture",
+        "text": "Bespoke pieces for apartments, villas, hotels, offices and development projects."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Selected projects",
+    "title": "Masonry gallery with a measured rhythm.",
+    "filters": ["All", "Kitchens", "Wardrobes", "Living Room", "Bedrooms"],
+    "items": [
+      { "title": "Linear Oak Kitchen", "category": "Kitchens" },
+      { "title": "Soft Gray Wardrobe", "category": "Wardrobes" },
+      { "title": "Floating Media Wall", "category": "Living Room" },
+      { "title": "Supermat Bedroom Suite", "category": "Bedrooms" },
+      { "title": "Minimal Apartment Joinery", "category": "Living Room" },
+      { "title": "High Gloss Kitchen", "category": "Kitchens" }
+    ],
+    "close": "Close gallery",
+    "previous": "Previous project",
+    "next": "Next project"
+  },
+  "gallery": {
+    "eyebrow": "Made by Forma",
+    "title": "Real homes. Made-to-measure details.",
+    "text": "A closer look at kitchens, wardrobes and living spaces designed, built and installed by our team.",
+    "imageAlt": "Custom furniture installation by Forma Mobilje, project"
+  },
+  "why": {
+    "eyebrow": "Why choose us",
+    "title": "Built with restraint, installed with precision.",
+    "text": "We combine precise site measurements, curated materials and professional installation for families, apartments, interior designers and construction companies.",
+    "items": [
+      "Precision Measurements",
+      "Premium Materials",
+      "Professional Installation",
+      "Modern Design",
+      "Made to Measure",
+      "Fast Delivery"
+    ]
+  },
+  "quote": {
+    "eyebrow": "Quotation",
+    "title": "Receive your quote within 24 hours",
+    "text": "Send the room type, city, floor plan or reference image. We will return with a clear next step and a practical estimate.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone",
+    "phonePlaceholder": "+383...",
+    "city": "City",
+    "cityPlaceholder": "Prishtina",
+    "projectType": "Project Type",
+    "select": "Select one",
+    "upload": "Upload Floor Plan",
+    "uploadText": "PDF, image or drawing",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about the dimensions, materials and timeline.",
+    "cta": "Receive your quote within 24 hours",
+    "types": ["Kitchen", "Wardrobe", "Closet", "TV Unit", "Bedroom", "Custom Furniture"]
+  },
+  "testimonials": {
+    "eyebrow": "Reviews",
+    "title": "Calm process. Precise result.",
+    "items": [
+      {
+        "rating": "5.0",
+        "quote": "The kitchen feels custom in the way every corner is used. The installation was clean and exact.",
+        "name": "Family home, Prishtina"
+      },
+      {
+        "rating": "5.0",
+        "quote": "They understood the drawings and delivered wardrobes that fit the apartment project perfectly.",
+        "name": "Construction partner, Ferizaj"
+      },
+      {
+        "rating": "5.0",
+        "quote": "Materials, details and communication were on the level we expect for premium interiors.",
+        "name": "Interior designer, Prizren"
+      }
+    ]
+  },
+  "beforeAfter": {
+    "eyebrow": "Before / After",
+    "title": "See the room change in one gesture.",
+    "before": "Before",
+    "after": "After",
+    "label": "Before after comparison",
+    "beforeAlt": "Kitchen before renovation",
+    "afterAlt": "Kitchen after custom furniture installation"
+  },
+  "materials": {
+    "eyebrow": "Materials",
+    "title": "Surfaces selected for real homes.",
+    "items": [
+      {
+        "title": "MDF High Gloss",
+        "text": "Reflective, clean and premium for contemporary kitchens and statement walls."
+      },
+      {
+        "title": "MDF Supermat",
+        "text": "Velvety matte finish with a quiet architectural look and soft-touch presence."
+      },
+      {
+        "title": "Melamine",
+        "text": "Durable Iveral surfaces for everyday furniture, wardrobes and utility spaces."
+      },
+      {
+        "title": "Wood Decor",
+        "text": "Natural oak, walnut and warm timber decors that bring depth without heaviness."
+      },
+      {
+        "title": "Accessories",
+        "text": "Soft-close hinges, premium runners, dividers, lighting and storage systems."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Answers before the first visit.",
+    "items": [
+      {
+        "q": "Do you visit the apartment or house before quoting?",
+        "a": "Yes. Projects start with measurements, material consultation and a clear scope so the quote matches the real space."
+      },
+      {
+        "q": "Which areas in Kosovo do you serve?",
+        "a": "We work across Kosovo, including Prishtina, Prizren, Peja, Gjilan, Ferizaj, Mitrovica and surrounding areas."
+      },
+      {
+        "q": "Can interior designers or construction companies collaborate with you?",
+        "a": "Yes. We support drawings, finish schedules, repeat apartment layouts and installation coordination for larger projects."
+      },
+      {
+        "q": "How long does production take?",
+        "a": "Timelines depend on project size and selected materials. Most residential projects are planned, produced and installed in stages after final approval."
+      }
+    ]
+  },
+  "footer": {
+    "text": "Custom kitchens, wardrobes, closets, TV units and furniture made to measure in Kosovo.",
+    "contact": "Contact",
+    "social": "Social",
+    "hours": "Hours",
+    "days": "Mon-Sat",
+    "location": "Prishtina, Kosovo",
+    "mapTitle": "Google Maps location in Prishtina Kosovo",
+    "whatsapp": "Contact on WhatsApp"
+  }
+}

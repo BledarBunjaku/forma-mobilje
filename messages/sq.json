@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "brand": "Forma",
+    "title": "Mobilje me porosi ne Kosove | Kuzhina, garderoba dhe interiere premium",
+    "description": "Kuzhina, garderoba, dollape, TV komoda dhe mobilje me porosi ne Kosove. Punim i sakte me MDF High Gloss, MDF Supermat, melamine dhe dekore druri.",
+    "keywords": [
+      "kuzhina me porosi Kosove",
+      "garderoba me porosi",
+      "mobilje me porosi Prishtine",
+      "MDF High Gloss",
+      "MDF Supermat",
+      "melamine iveral",
+      "TV komoda"
+    ],
+    "ogTitle": "Mobilje me porosi, te projektuara rreth shtepise suaj",
+    "ogDescription": "Kuzhina, garderoba dhe mobilje premium te punuara me precizion ne Kosove.",
+    "imageAlt": "Kuzhine premium e punuar me porosi"
+  },
+  "nav": {
+    "home": "Ballina",
+    "kitchens": "Kuzhina",
+    "wardrobes": "Garderoba",
+    "projects": "Projektet",
+    "about": "Rreth nesh",
+    "contact": "Kontakt",
+    "quote": "Oferta falas",
+    "openMenu": "Hap menune",
+    "closeMenu": "Mbyll menune",
+    "toggleTheme": "Ndrysho pamjen",
+    "language": "Gjuha"
+  },
+  "hero": {
+    "eyebrow": "Me porosi ne Kosove",
+    "title": "Mobilje te krijuara rreth shtepise suaj",
+    "subtitle": "Kuzhina, garderoba dhe mobilje premium, te punuara me precizion.",
+    "primary": "Kerko oferte falas",
+    "secondary": "Shiko projektet",
+    "scroll": "Shko te sherbimet",
+    "imageAlt": "Kuzhine moderne premium me elemente te punuara me porosi"
+  },
+  "services": {
+    "eyebrow": "Sherbimet",
+    "title": "Elegance e qete per cdo hapesire.",
+    "text": "Nga matja e pare deri te montimi final, cdo detaj projektohet sipas arkitektures dhe ritmit te shtepise suaj.",
+    "cta": "Fillo projektin",
+    "items": [
+      {
+        "title": "Kuzhina",
+        "text": "Kuzhina arkitektonike te planifikuara per gatim, organizim, ndricim dhe perdorim te perditshem."
+      },
+      {
+        "title": "Garderoba",
+        "text": "Garderoba me porosi, fronte elegante, mekanizma te qete dhe organizim i brendshem i menduar mire."
+      },
+      {
+        "title": "TV komoda",
+        "text": "Mure TV dhe komoda moderne me kabllim te fshehur, proporcione te pastra dhe ruajtje funksionale."
+      },
+      {
+        "title": "Dhoma gjumi",
+        "text": "Sisteme te qeta per dhoma gjumi: ballina krevati, dollape, tavolina grimi dhe ndricim i integruar."
+      },
+      {
+        "title": "Mobilje me porosi",
+        "text": "Zgjidhje te vecanta per apartamente, shtepi, hotele, zyra dhe projekte ndertimi."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projekte te zgjedhura",
+    "title": "Galeri me ritëm te matur dhe pamje premium.",
+    "filters": ["Te gjitha", "Kuzhina", "Garderoba", "Dhome dite", "Dhoma gjumi"],
+    "items": [
+      { "title": "Kuzhine lineare me oak", "category": "Kuzhina" },
+      { "title": "Garderobe gri supermat", "category": "Garderoba" },
+      { "title": "Mur TV i varur", "category": "Dhome dite" },
+      { "title": "Suitë gjumi Supermat", "category": "Dhoma gjumi" },
+      { "title": "Mobilim minimal per apartament", "category": "Dhome dite" },
+      { "title": "Kuzhine High Gloss", "category": "Kuzhina" }
+    ],
+    "close": "Mbyll galerine",
+    "previous": "Projekti i kaluar",
+    "next": "Projekti tjeter"
+  },
+  "gallery": {
+    "eyebrow": "Punuar nga Forma",
+    "title": "Shtepi reale. Detaje sipas mases.",
+    "text": "Nje pamje me e afert e kuzhinave, garderobave dhe ambienteve te projektuara, prodhuara dhe montuara nga ekipi yne.",
+    "imageAlt": "Mobilje me porosi nga Forma Mobilje, projekti"
+  },
+  "why": {
+    "eyebrow": "Pse ne",
+    "title": "Punim i matur, montim i sakte.",
+    "text": "Bashkojme matje te sakta ne objekt, materiale te perzgjedhura dhe montim profesional per familje, apartamente, dizajnere interieri dhe kompani ndertimi.",
+    "items": [
+      "Matje precize",
+      "Materiale premium",
+      "Montim profesional",
+      "Dizajn modern",
+      "Me mase te sakte",
+      "Afate te shpejta"
+    ]
+  },
+  "quote": {
+    "eyebrow": "Oferta",
+    "title": "Prano oferten brenda 24 oreve",
+    "text": "Dergo llojin e projektit, qytetin, planin e baneses ose foto reference. Ju kthehemi me hapin e radhes dhe nje vleresim te qarte.",
+    "name": "Emri",
+    "namePlaceholder": "Emri juaj",
+    "phone": "Telefoni",
+    "phonePlaceholder": "+383...",
+    "city": "Qyteti",
+    "cityPlaceholder": "Prishtine",
+    "projectType": "Lloji i projektit",
+    "select": "Zgjidhni",
+    "upload": "Ngarko planin",
+    "uploadText": "PDF, foto ose vizatim",
+    "message": "Mesazhi",
+    "messagePlaceholder": "Na tregoni per dimensionet, materialet dhe afatin.",
+    "cta": "Prano oferten brenda 24 oreve",
+    "types": ["Kuzhine", "Garderobe", "Dollap", "TV komode", "Dhome gjumi", "Mobilje me porosi"]
+  },
+  "testimonials": {
+    "eyebrow": "Vleresime",
+    "title": "Proces i qete. Rezultat i sakte.",
+    "items": [
+      {
+        "rating": "5.0",
+        "quote": "Kuzhina u pershtat perfekt me hapesiren. Cdo qoshe eshte shfrytezuar dhe montimi ishte shume i paster.",
+        "name": "Shtepi familjare, Prishtine"
+      },
+      {
+        "rating": "5.0",
+        "quote": "I lexuan vizatimet sakte dhe garderobat dolen fiks per projektin e apartamenteve.",
+        "name": "Partner ndertimi, Ferizaj"
+      },
+      {
+        "rating": "5.0",
+        "quote": "Materialet, detajet dhe komunikimi ishin ne nivelin qe kerkojme per interiere premium.",
+        "name": "Dizajnere interieri, Prizren"
+      }
+    ]
+  },
+  "beforeAfter": {
+    "eyebrow": "Para / Pas",
+    "title": "Shih ndryshimin e hapesires me nje levizje.",
+    "before": "Para",
+    "after": "Pas",
+    "label": "Krahasimi para dhe pas",
+    "beforeAlt": "Kuzhine para renovimit",
+    "afterAlt": "Kuzhine pas montimit te mobiljeve me porosi"
+  },
+  "materials": {
+    "eyebrow": "Materialet",
+    "title": "Siperfaqe te zgjedhura per shtepi reale.",
+    "items": [
+      {
+        "title": "MDF High Gloss",
+        "text": "Siperfaqe reflektuese, e paster dhe premium per kuzhina moderne dhe mure akcentuese."
+      },
+      {
+        "title": "MDF Supermat",
+        "text": "Finish mat me prekje te bute, pamje arkitektonike dhe prezence te qete."
+      },
+      {
+        "title": "Melamine",
+        "text": "Siperfaqe te qendrueshme Iveral per mobilje te perditshme, garderoba dhe hapesira funksionale."
+      },
+      {
+        "title": "Wood Decor",
+        "text": "Dekore oak, arre dhe dru i ngrohte qe sjellin thellesi pa e renduar ambientin."
+      },
+      {
+        "title": "Aksesore",
+        "text": "Mentesha soft-close, shina premium, ndarese, ndricim dhe sisteme organizimi."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Pergjigje para vizites se pare.",
+    "items": [
+      {
+        "q": "A vini ne banese apo shtepi para ofertes?",
+        "a": "Po. Projekti fillon me matje, konsultim per materiale dhe sqarim te hapesires, qe oferta te jete reale."
+      },
+      {
+        "q": "Ne cilat qytete te Kosoves punoni?",
+        "a": "Punojme ne gjithe Kosoven, perfshire Prishtinen, Prizrenin, Pejen, Gjilanin, Ferizajn, Mitrovicen dhe rrethinat."
+      },
+      {
+        "q": "A bashkepunoni me dizajnere interieri dhe kompani ndertimi?",
+        "a": "Po. Mbulojme vizatime, lista materialesh, layout-e te perseritura apartamentesh dhe koordinim te montimit per projekte me te medha."
+      },
+      {
+        "q": "Sa zgjat prodhimi?",
+        "a": "Afati varet nga madhesia e projektit dhe materiali i zgjedhur. Shumica e projekteve rezidenciale planifikohen, prodhohen dhe montohen me faza pas aprovimit final."
+      }
+    ]
+  },
+  "footer": {
+    "text": "Kuzhina, garderoba, dollape, TV komoda dhe mobilje me porosi, te punuara me mase ne Kosove.",
+    "contact": "Kontakt",
+    "social": "Social",
+    "hours": "Orari",
+    "days": "Hene-Shtune",
+    "location": "Prishtine, Kosove",
+    "mapTitle": "Lokacioni ne Google Maps ne Prishtine, Kosove",
+    "whatsapp": "Kontakto ne WhatsApp"
+  }
+}
